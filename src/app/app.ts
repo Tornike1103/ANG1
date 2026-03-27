@@ -11,6 +11,13 @@ export class App {
   protected readonly title = signal('ANG1');
 
 
+  onButtonclick(product:any){
+    console.log(product.id);
+    
+console.log(product.name);
+
+
+  }
 
 
   products=[
